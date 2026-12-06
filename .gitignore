@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+temp_uploads/
+*.tmp

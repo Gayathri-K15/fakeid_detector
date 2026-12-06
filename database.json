@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "description": "Synthetic reference registry for IDGuard AI demonstration prototype. Contains fictional identities only.",
+    "id_format_pattern": "^IDG-\\d{4}-\\d{4}$"
+  },
+  "records": [
+    {
+      "id_number": "IDG-2025-1042",
+      "full_name": "Elena Vance",
+      "institution_name": "CyberSec Institute",
+      "date_of_birth": "1999-04-18",
+      "issue_date": "2025-01-15",
+      "expiry_date": "2028-12-31",
+      "status": "active",
+      "clearance_level": "Tier-2 Researcher",
+      "notes": "Valid synthetic reference record #1"
+    },
+    {
+      "id_number": "IDG-2026-2088",
+      "full_name": "Marcus Chen",
+      "institution_name": "Meridian Tech University",
+      "date_of_birth": "2001-09-22",
+      "issue_date": "2026-02-01",
+      "expiry_date": "2029-05-15",
+      "status": "active",
+      "clearance_level": "Graduate Fellow",
+      "notes": "Valid synthetic reference record #2"
+    },
+    {
+      "id_number": "IDG-2021-0419",
+      "full_name": "Priya Nair",
+      "institution_name": "Apex Engineering College",
+      "date_of_birth": "1998-11-05",
+      "issue_date": "2021-07-01",
+      "expiry_date": "2024-06-30",
+      "status": "expired",
+      "clearance_level": "Alumni Access",
+      "notes": "Expired synthetic reference record"
+    },
+    {
+      "id_number": "IDG-2024-7731",
+      "full_name": "Victor Drago",
+      "institution_name": "Northbridge Academy",
+      "date_of_birth": "1997-02-14",
+      "issue_date": "2024-03-10",
+      "expiry_date": "2028-03-10",
+      "status": "revoked",
+      "revocation_reason": "Credential reported compromised and deactivated by issuing security office.",
+      "clearance_level": "Suspended",
+      "notes": "Revoked synthetic reference record"
+    },
+    {
+      "id_number": "IDG-2025-5510",
+      "full_name": "Sarah Jenkins",
+      "institution_name": "Vanguard Research Lab",
+      "date_of_birth": "2000-06-30",
+      "issue_date": "2025-05-01",
+      "expiry_date": "2028-08-31",
+      "status": "active",
+      "clearance_level": "Lab Analyst",
+      "notes": "Authentic baseline record used to detect identity/institution mismatches"
+    }
+  ]
+}
